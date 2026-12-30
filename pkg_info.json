@@ -1,0 +1,8 @@
+{
+  "filename": "indac.db_3.2.3.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "indac.db",
+  "source_ver": "src/contrib/indac.db_3.2.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/indac.db_3.2.3.tar.gz",
+  "version": "3.2.3"
+}
